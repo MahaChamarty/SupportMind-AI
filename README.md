@@ -2,7 +2,6 @@
 
 ### Memory-Powered Customer Support Agent
 
-Built for HackWithHyderabad 4.0 — Agentic AI Hackathon.
 
 ## Overview
 
